@@ -2562,6 +2562,14 @@ minimum_perc           = 0
 replace_edited_strings = false
 keep_translations      = false
 
+[o:first-inspires:p:ftcdocs:r:volunteer_docs--control_system_advisor--index]
+file_filter            = locale/<lang>/LC_MESSAGES/volunteer_docs/control_system_advisor/index.po
+source_file            = locale/pot/volunteer_docs/control_system_advisor/index.pot
+type                   = PO
+minimum_perc           = 0
+replace_edited_strings = false
+keep_translations      = false
+
 [o:first-inspires:p:ftcdocs:r:volunteer_docs--technical_director--index]
 file_filter            = locale/<lang>/LC_MESSAGES/volunteer_docs/technical_director/index.po
 source_file            = locale/pot/volunteer_docs/technical_director/index.pot

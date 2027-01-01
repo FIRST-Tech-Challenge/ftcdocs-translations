@@ -2202,6 +2202,14 @@ minimum_perc           = 0
 replace_edited_strings = false
 keep_translations      = false
 
+[o:first-inspires:p:ftcdocs:r:robot_building--battery_guide--battery-guide]
+file_filter            = locale/<lang>/LC_MESSAGES/robot_building/battery_guide/battery-guide.po
+source_file            = locale/pot/robot_building/battery_guide/battery-guide.pot
+type                   = PO
+minimum_perc           = 0
+replace_edited_strings = false
+keep_translations      = false
+
 [o:first-inspires:p:ftcdocs:r:robot_building--best_practices--battery-mounting]
 file_filter            = locale/<lang>/LC_MESSAGES/robot_building/best_practices/battery-mounting.po
 source_file            = locale/pot/robot_building/best_practices/battery-mounting.pot
